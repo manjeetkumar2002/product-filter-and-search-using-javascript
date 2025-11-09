@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Filter and Search using javascript</title>
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body class="bg-light">
+    <div class="container">
+        <div class="row p-3">
+            <div class="col-9">
+                <input id="input" type="email" class="form-control"  placeholder="Search product name here...">
+            </div>
+            <div class="col-3">
+                <button class="btn btn-primary" id="search">search</button>
+            </div>
+        </div>
+        <div class="row ps-3">
+            <div class="col">
+            <button class="btn btn-outline-primary" id="all">All</button>
+            <button class="btn btn-outline-primary" id="topwear">Topwear</button>
+            <button class="btn btn-outline-primary" id="bottomwear">Bottomwear</button>
+            <button class="btn btn-outline-primary" id="jacket">Jacket</button>
+            <button class="btn btn-outline-primary" id="watch">Watch</button>
+            </div>
+        </div>
+        <div class="row mt-4 ps-md-5 pe-md-5" id="card-container">
+
+        </div>
+        <script src="./app.js"></script>
+    </div>
+</body>
+</html>
